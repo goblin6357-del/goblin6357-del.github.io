@@ -1,24 +1,113 @@
-h1 {
-  font-size: 4rem;
-  font-family: "Roboto Slab", var(--pico-font-family);
-  font-optical-sizing: auto;
-  font-weight: 800;
-  font-style: normal;
-  /* hyphens: auto; */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
-pre {
-  margin-top: calc(var(--pico-spacing) / 2);
+
+body {
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
 }
-.ignore {
-  display: none;
+
+header {
+    background-color: #1e293b;
+    color: #fff;
+    padding: 2rem 1rem;
+    text-align: center;
 }
-@media screen and (max-width: 575px) {
-  h1 {
-    font-size: 2.5rem;
-  }
+
+header p {
+    color: #cbd5e1;
+    margin: 0.5rem 0 1.5rem;
 }
-@media screen and (max-width: 360px) {
-  h1 {
-    font-size: 2rem;
-  }
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    background-color: #334155;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    transition: background 0.2s;
+}
+
+nav a:hover {
+    background-color: #3b82f6;
+}
+
+main {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.categoria {
+    margin-bottom: 3rem;
+}
+
+.categoria h2 {
+    margin-bottom: 1.2rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #cbd5e1;
+    color: #1e293b;
+}
+
+.grid-tutoriales {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.tarjeta {
+    background: #fff;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.tarjeta h3 {
+    color: #0f172a;
+    margin-bottom: 0.5rem;
+}
+
+.tarjeta p {
+    color: #475569;
+    font-size: 0.95rem;
+    margin-bottom: 1.2rem;
+}
+
+.btn {
+    display: inline-block;
+    text-align: center;
+    background-color: #2563eb;
+    color: #fff;
+    text-decoration: none;
+    padding: 0.6rem 1rem;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: background 0.2s;
+}
+
+.btn:hover {
+    background-color: #1d4ed8;
+}
+
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    background-color: #e2e8f0;
+    color: #475569;
+    margin-top: 2rem;
 }
