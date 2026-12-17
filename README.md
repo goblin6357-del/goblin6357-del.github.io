@@ -1,6 +1,5 @@
 ---
-layout: default
-title: Cómo instalar Windows paso a paso
+ Cómo instalar Windows paso a paso
 description: Guía práctica y segura para instalar Windows desde una unidad USB booteable.
 ---
 
