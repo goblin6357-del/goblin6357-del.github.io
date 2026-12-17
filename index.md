@@ -1,9 +1,48 @@
-
 ---
 layout: default
 title: Cómo instalar Windows paso a paso
 description: Guía práctica y segura para instalar Windows desde una unidad USB booteable.
 ---
+<style>
+  /* Banner navideño superior */
+  .banner-navidad {
+    background: linear-gradient(90deg, #b91c1c, #15803d, #b91c1c);
+    color: #ffffff;
+    text-align: center;
+    padding: 14px 20px;
+    border-radius: 10px;
+    font-size: 1.25rem;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+    margin-bottom: 24px;
+    border: 2px solid #facc15;
+  }
+
+  /* Dar más color al fondo general y títulos */
+  body {
+    background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%) !important;
+    color: #f1f5f9 !important;
+  }
+
+  h1, h2, h3 {
+    color: #38bdf8 !important;
+  }
+
+  /* Resaltar el bloque de aviso */
+  blockquote {
+    background-color: rgba(250, 204, 21, 0.12) !important;
+    border-left: 4px solid #facc15 !important;
+    padding: 12px 16px !important;
+    border-radius: 6px;
+    color: #fef08a !important;
+  }
+</style>
+
+<div class="banner-navidad">
+  🎄🎅 Feliz Navidad para todos "APSTI" 🎁✨
+</div>
+
 
 # Cómo instalar Windows paso a paso
 
