@@ -1,73 +1,69 @@
-# <span style="color: #ff201e">Quick.</span> The fastest and easiest way to&nbsp;create a&nbsp;GitHub Pages website for your project.
-#### The Quick theme magically transforms your `README.md` into a GitHub Pages site, applying clean and visually appealing styles.
+---
+layout: default
+title: Cómo instalar Windows paso a paso
+description: Guía práctica y segura para instalar Windows desde una unidad USB booteable.
+---
 
-<p class="ignore">Just see it yourself&thinsp;—&thinsp;<a href="https://devich.github.io/quick/">this page</a> is the same <code>README.md</code> file you’re reading, but with the Quick theme applied:</p>
+# Cómo instalar Windows paso a paso
 
-<a class="ignore" href="https://devich.github.io/quick/"><img src="assets/img/preview.png" alt="Quick preview"></a>
+Instalar Windows desde cero ayuda a resolver fallos graves del sistema, eliminar malware persistente o preparar un equipo nuevo o un disco recién cambiado.
 
-## Quick start
+> **Aviso importante antes de empezar:** una instalación limpia puede borrar los archivos de la partición donde instales Windows. Haz una copia de seguridad de tus documentos, fotos y contraseñas en un disco externo o en la nube antes de continuar.
 
-1. Make sure a `README.md` file exists in the root directory of your repo, and GitHub Pages is enabled in your repository settings.
+---
 
-2. Create a file named `_config.yml` in the root directory of your repository. The file should contain the following content:
-```yaml
-remote_theme: devich/quick@0.0.1
-```
+## 1. Requisitos previos y materiales
 
-3. That’s it! There is no step 3. You now have a GitHub Pages website that’s based on your `README.md` file. The changes will take effect some time after you commit and push your updates to the repository. Enjoy your new website!
+* **Una memoria USB** de al menos **8 GB** (se formateará por completo durante el proceso).
+* **Otro PC con conexión a internet** para descargar la herramienta oficial de Microsoft y crear el USB de instalación.
+* **Clave de producto de Windows** (opcional durante la instalación; si tu equipo ya tenía Windows activado con licencia digital vinculada a tu cuenta Microsoft o placa base, suele activarse automáticamente al conectarte a internet).
+* **Energía garantizada:** conecta el portátil al cargador o asegúrate de que el PC de escritorio esté protegido frente a cortes de luz.
 
+---
 
-## Looking for a simple landing page for your project? 
+## 2. Crear el USB de instalación
 
-No problem! You’re not restricted to using `readme.md` as the index page of your site. Simply create a file named `index.md`, and this theme will use it as the home page. Feel free to create as many pages as you want and link them within your site.
+1. Conecta la memoria USB de 8 GB o más al equipo que funciona.
+2. Descarga la herramienta oficial de creación de medios (**Media Creation Tool**) desde el sitio web oficial de Microsoft para la versión de Windows que deseas instalar.
+3. Ejecuta la herramienta como administrador y acepta los términos de licencia.
+4. Selecciona **Crear medios de instalación (unidad flash USB, DVD o archivo ISO)** y elige el idioma, la edición y la arquitectura correspondientes.
+5. Elige **Unidad flash USB**, selecciona tu memoria USB de la lista y espera a que complete la descarga y preparación del medio.
 
-For instance, if you need a home page and an ‘About’ page, create files named `index.md` and `about.md`. Inside the `index.md` file, you can link to your ‘About’ page like this:
+---
 
-```md
-[About this project](about)
-```
+## 3. Arrancar desde el USB (BIOS / UEFI y menú de arranque)
 
+1. Conecta el USB booteable en el equipo donde vas a instalar Windows y enciéndelo o reinícialo.
+2. Pulsa repetidamente la tecla de **menú de arranque (Boot Menu)** o entra en la **BIOS / UEFI** justo al encender el logo del fabricante (las teclas más comunes son `F12`, `F11`, `F10`, `F2`, `Esc` o `Supr` / `Del`, según la marca).
+3. Selecciona la **unidad USB** como dispositivo de arranque (preferiblemente en modo **UEFI** si el equipo lo soporta).
+4. Guarda los cambios y sal si entraste en la BIOS/UEFI para que el equipo reinicie desde el USB.
 
-## Fine tuning
-### Additional settings in _config.yml
+---
 
-You can set additional parameters for the site in the `_config.yml` file.
+## 4. Instalar Windows
 
-The following options are available:
+1. Cuando aparezca la pantalla de configuración de Windows, selecciona **Idioma**, **Formato de hora y moneda** y **Teclado o método de entrada**, y haz clic en **Siguiente**.
+2. Pulsa **Instalar ahora** (o sigue el asistente inicial de instalación según la versión).
+3. Introduce tu **clave de producto** si la tienes a mano, o selecciona **No tengo clave de producto** para activarlo después.
+4. Elige la edición de Windows correspondiente y acepta los términos de licencia.
+5. Selecciona **Personalizada: instalar solo Windows (avanzado)** para controlar las particiones.
+6. Elige la unidad o partición principal donde se instalará Windows:
+   * Si vas a hacer una instalación limpia en esa partición, puedes eliminar las particiones antiguas del sistema o formatear la partición principal (ten cuidado de no borrar discos o particiones donde guardes respaldos).
+7. Selecciona el **espacio sin asignar** o la partición formateada y haz clic en **Siguiente**. Espera a que se copien e instalen los archivos; el equipo se reiniciará varias veces.
 
-- `lang:` sets the language of the site. E.g. `en-US`, `uk`, `pl`, `fr-CA` and so on. The default value is `en-US`.
-- `bg_color:` sets the background color of your website. Can be `dark`, `light` or `auto`. The default value is `auto`.
-- `theme_color:` sets the main accent color for buttons, links, etc. It can be <nobr><code class="highlighter-rouge" style="color:#c52f21">red</code>,</nobr> <nobr><code class="highlighter-rouge" style="color:#d92662">pink</code>,</nobr> <nobr><code class="highlighter-rouge" style="color:#c0208a">fuchsia</code>,</nobr> <nobr><code class="highlighter-rouge" style="color:#9136a3">purple</code>,</nobr> <nobr><code class="highlighter-rouge" style="color:#7540be">violet</code>,</nobr> <nobr><code class="highlighter-rouge" style="color:#524ed1">indigo</code>,</nobr> <nobr><code class="highlighter-rouge" style="color:#2060de">blue</code>,</nobr> <nobr><code class="highlighter-rouge" style="color:#0172ac">azure</code>,</nobr> <nobr><code class="highlighter-rouge" style="color:#047878">cyan</code>,</nobr> <nobr><code class="highlighter-rouge" style="color:#007a50">jade</code>,</nobr> <nobr><code class="highlighter-rouge" style="color:#398712">green</code>,</nobr> <nobr><code class="highlighter-rouge" style="color:#a5d601">lime</code>,</nobr> <nobr><code class="highlighter-rouge" style="color:#f2df0d">yellow</code>,</nobr> <nobr><code class="highlighter-rouge" style="color:#ffbf00">amber</code>,</nobr> <nobr><code class="highlighter-rouge" style="color:#ff9500">pumpkin</code>,</nobr> <nobr><code class="highlighter-rouge" style="color:#d24317">orange</code>,</nobr> <nobr><code class="highlighter-rouge" style="color:#ccc6b4">sand</code>,</nobr> <nobr><code class="highlighter-rouge" style="color:#ababab">grey</code>,</nobr> <nobr><code class="highlighter-rouge" style="color:#646b79">zinc</code> or <nobr><code class="highlighter-rouge" style="color:#525f7a">slate</code>.</nobr> The default value is <nobr><code class="highlighter-rouge" style="color:#0172ac">azure</code>.
-- `title:` sets the title of the site. If not set, your repository name will be used.
-- `description`: sets the meta description tag, which typically contains a concise, relevant summary of the page’s content.
-- `keywords`: sets keywords for the page, separated with commas.
-- `gtag`: sets your Google Analytics tag if needed (e.g. G-A1BCDEFGHI).
+---
 
-Alternatively, you can copy the contents of the `_config.yml` file from the [theme repository](https://github.com/devich/quick/blob/main/_config.yml) into your own `_config.yml` file. This will give you access to all available options at once.
+## 5. Configuración inicial (OOBE) y pasos posteriores
 
+1. Tras el último reinicio, configura tu **país/región**, **distribución de teclado** y **nombre del equipo**.
+2. Conéctate a Wi-Fi o Ethernet e inicia sesión con tu **cuenta de Microsoft** (o sigue las opciones disponibles según tu edición y versión).
+3. Revisa las opciones de privacidad y espera a que termine de preparar el escritorio.
+4. **Actualiza el sistema y los controladores:** abre **Windows Update**, busca e instala las actualizaciones pendientes y comprueba en **Administrador de dispositivos** que no queden componentes sin controlador (especialmente tarjeta gráfica, Wi-Fi y chipset).
 
+---
 
-### Ignoring
+## Solución rápida de problemas comunes
 
-If there’s a block in the `README.md` file that you don’t want to display on the GitHub Pages site, you can format this block as HTML and assign the `class="ignore"` attribute to it.
-
-<p class="ignore">
-    This paragraph <a href="https://devich.github.io/quick/">will not be displayed</a>
-    on the site because it has an <code>"ignore"</code> class.
-</p>
-
-```html
-<p class="ignore">
-    This paragraph <a href="https://devich.github.io/quick/">will not be
-    displayed</a> on the site because it has an <code>"ignore"</code> class.
-</p>
-```
-
-
-### More customization
-
-If you need to use your own CSS styles, create a file `assets/css/custom.css` in your repository and add your styles to it.
-
-For a custom favicon, just place your file in `PNG` format at `assets/img/favicon.png`.
-
-For full control, clone this repository and modify the template as you need.
+* **El PC no arranca desde el USB:** revisa que el USB esté bien conectado (prueba un puerto USB 2.0 o trasero si falla uno frontal), desactiva temporalmente *Fast Boot* si es necesario o verifica que esté seleccionado en el menú de arranque.
+* **No aparece el disco donde quieres instalar:** en equipos recientes o con ciertos controladores de almacenamiento, puede ser necesario cargar el controlador IRST/almacenamiento del fabricante o revisar el modo del controlador en la BIOS/UEFI.
+* **Falta Wi-Fi tras instalar:** descarga el controlador de red desde otro equipo en un pendrive o conecta el PC temporalmente por cable Ethernet para ejecutar Windows Update.
