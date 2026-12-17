@@ -1,4 +1,4 @@
-{% include_relative README.md %}
+
 ---
 layout: default
 title: Cómo instalar Windows paso a paso
