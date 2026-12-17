@@ -1,4 +1,101 @@
 ---
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutoriales de Computación</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Guías y Tutoriales de Computación</h1>
+        <p>Aprende desde lo básico hasta temas avanzados paso a paso.</p>
+        <nav>
+            <a href="#basico">Básico</a>
+            <a href="#ofimatica">Ofimática</a>
+            <a href="#programacion">Programación</a>
+            <a href="#mantenimiento">Mantenimiento</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Sección Básico -->
+        <section id="basico" class="categoria">
+            <h2>1. Fundamentos de Computación</h2>
+            <div class="grid-tutoriales">
+                <article class="tarjeta">
+                    <h3>Atajos de teclado esenciales</h3>
+                    <p>Domina Ctrl+C, Ctrl+V, Alt+Tab y otros atajos para trabajar el doble de rápido.</p>
+                    <a href="tutoriales/atajos.html" class="btn">Leer guía</a>
+                </article>
+                <article class="tarjeta">
+                    <h3>Organización de archivos y carpetas</h3>
+                    <p>Aprende a mantener tu escritorio limpio y a encontrar documentos al instante.</p>
+                    <a href="tutoriales/archivos.html" class="btn">Leer guía</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Sección Ofimática -->
+        <section id="ofimatica" class="categoria">
+            <h2>2. Ofimática (Word, Excel, PowerPoint)</h2>
+            <div class="grid-tutoriales">
+                <article class="tarjeta">
+                    <h3>Primeros pasos en Excel</h3>
+                    <p>Fórmulas básicas: SUMA, PROMEDIO, SI y cómo crear gráficos sencillos.</p>
+                    <a href="tutoriales/excel-basico.html" class="btn">Leer guía</a>
+                </article>
+                <article class="tarjeta">
+                    <h3>Formato profesional en Word</h3>
+                    <p>Índices automáticos, encabezados, pies de página y saltos de sección.</p>
+                    <a href="tutoriales/word-formato.html" class="btn">Leer guía</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Sección Programación -->
+        <section id="programacion" class="categoria">
+            <h2>3. Programación y Desarrollo</h2>
+            <div class="grid-tutoriales">
+                <article class="tarjeta">
+                    <h3>Crea tu primera página web</h3>
+                    <p>Introducción a HTML y CSS desde cero para publicar en GitHub Pages.</p>
+                    <a href="tutoriales/html-css.html" class="btn">Leer guía</a>
+                </article>
+                <article class="tarjeta">
+                    <h3>Introducción a Python</h3>
+                    <p>Instalación, variables, condicionales y tu primer script.</p>
+                    <a href="tutoriales/python.html" class="btn">Leer guía</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Sección Mantenimiento -->
+        <section id="mantenimiento" class="categoria">
+            <h2>4. Mantenimiento y Seguridad</h2>
+            <div class="grid-tutoriales">
+                <article class="tarjeta">
+                    <h3>Cómo acelerar Windows</h3>
+                    <p>Desactiva programas de inicio y libera espacio en disco sin programas externos.</p>
+                    <a href="tutoriales/acelerar-pc.html" class="btn">Leer guía</a>
+                </article>
+                <article class="tarjeta">
+                    <h3>Seguridad básica en Internet</h3>
+                    <p>Cómo identificar correos falsos (phishing) y crear contraseñas seguras.</p>
+                    <a href="tutoriales/seguridad.html" class="btn">Leer guía</a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 - Creado con GitHub Pages</p>
+    </footer>
+
+</body>
+</html>
 layout: default
 title: Tutoriales de Computación
 ---
